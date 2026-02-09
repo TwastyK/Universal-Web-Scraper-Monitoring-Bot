@@ -1,0 +1,5 @@
+config.py
+seen_urls.txt
+*.xlsx
+__pycache__/
+.venv/
