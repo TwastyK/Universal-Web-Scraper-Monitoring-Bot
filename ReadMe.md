@@ -1,26 +1,31 @@
-# Universal Web Scraper & Monitoring Bot 🚀
+# 🚀 Universal Market Sentinel: Lead Generation & Monitoring Bot
+### [Автоматизируйте захват рынка. Будьте первыми.]
 
-Мощный инструмент для автоматического сбора и мониторинга заказов с фриланс-бирж (Kwork) и досок объявлений (av.by). 
+![Efficiency](https://img.shields.io/badge/Efficiency-24/7_Monitoring-blue)
+![Security](https://img.shields.io/badge/Protection-Anti--Detection-success)
+![Data](https://img.shields.io/badge/Export-Excel_Reports-orange)
 
-## ✨ Ключевые фичи
-- **Deep Scan Mode**: Обход пагинации через URL и сбор данных со всех страниц.
-- **Smart Monitoring**: Фоновое отслеживание новых заказов с мгновенным уведомлением в Telegram.
-- **Anti-Detection**: Подключение к уже запущенному экземпляру Chrome (через Debug Port) для обхода систем защиты.
-- **Smart Price Extraction**: Умный поиск цен на странице с использованием регулярных выражений.
-- **Data Export**: Автоматическое сохранение всех найденных заказов в Excel-отчеты.
+**Universal Market Sentinel** — это профессиональный инструмент для тех, чей доход зависит от скорости реакции. Бот мониторит фриланс-биржи (Kwork) и торговые площадки (av.by) в режиме реального времени, уведомляя вас о новых лидах раньше конкурентов.
 
-## 🛠 Технологии
-- Python 3.x
-- Selenium (Chrome Driver)
-- Pandas (Excel Reporting)
-- Telegram Bot API (Requests)
+## 😫 Почему это нужно вашему бизнесу:
 
-## 🚀 Быстрый старт
-1. Запустите Chrome с открытым портом отладки:
-   `chrome.exe --remote-debugging-port=9222`
-2. Склонируйте репозиторий:
-   `git clone https://github.com/TwastyK/Universal-Web-Scraper-Monitoring-Bot.git`
-3. Установите зависимости:
-   `pip install -r requirements.txt`
-4. Настройте `config.py` (используйте `config.py.example`)
-5. Запустите: `python main.py`
+* **Вы упускаете заказы:** Лучшие офферы забирают в первые 5 минут. Бот присылает уведомление в Telegram через секунду после публикации.
+* **Вас банят за парсинг:** Технология **Anti-Detection (Debug Port)** подключается к реальному браузеру, имитируя поведение живого человека.
+* **Рутина убивает продуктивность:** Автоматический сбор данных с десятков страниц пагинации и экспорт в Excel заменяет часы ручного труда.
+* **Сложный поиск цен:** Умные алгоритмы извлекают стоимость товаров/услуг даже из неструктурированного текста.
+
+
+
+## 💎 Ключевые возможности
+- **Deep Scan Mode:** Полный обход пагинации и сбор архивных данных.
+- **Smart Monitoring:** Фоновое отслеживание обновлений 24/7.
+- **Data Analytics:** Формирование готовых отчетов для анализа рыночных цен.
+- **Telegram Integration:** Мгновенные пуш-уведомления с прямыми ссылками на заказы.
+
+## ⚙️ Установка
+1. Запустите Chrome с портом отладки: `chrome.exe --remote-debugging-port=9222`
+2. Настройте `config.py` (токен бота и ссылки для мониторинга).
+3. Запустите: `python main.py`
+
+---
+*Developed for professionals who value speed and data accuracy.*
